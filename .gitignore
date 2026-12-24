@@ -21,3 +21,6 @@ build/
 cmake_install.cmake
 fmt-*.cmake
 fmt.pc
+
+#meson
+.meson-subproject-wrap-hash.txt
